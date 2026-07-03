@@ -1,0 +1,6 @@
+{
+  "name": "New Prakash Watch Co.",
+  "description": "Official website of New Prakash Watch Co., a trusted watch and wall clock store in Palam, New Delhi. Discover premium watches, clocks, accessories, and professional services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
